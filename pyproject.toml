@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fpga-bench"
+version = "0.1.0"
+description = "Zero-dependency FPGA benchmark runner and Roofline/DMA calibration tool"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+fpga-bench = "fpga_bench.cli:main"

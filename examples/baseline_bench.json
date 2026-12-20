@@ -1,0 +1,14 @@
+{
+  "name": "dot4_cnn_baseline",
+  "target": "xc7z020",
+  "total_ops": 18000000,
+  "total_bytes": 1310720,
+  "cpu_baseline_ms": 11.4,
+  "dma_ms": 0.58,
+  "kernel_cycles": 210000,
+  "fmax_mhz": 100.0,
+  "latency_ms_samples": [2.65, 2.70, 2.68, 2.72, 2.69],
+  "golden_outputs": [10, 25, -14],
+  "actual_outputs": [10, 25, -14],
+  "max_abs_err_tol": 1.0
+}

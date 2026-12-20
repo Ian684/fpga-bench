@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "tool": "dma-budget",
+  "metrics": {
+    "dma_only_gbps": 2.45,
+    "total_latency_ms": 1.98
+  }
+}

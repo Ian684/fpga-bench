@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "tool": "accel-roofline",
+  "metrics": {
+    "attainable_gops": 10.5,
+    "theoretical_speedup": 6.4
+  }
+}
